@@ -23,9 +23,9 @@
     "test": "jest"
   },
   "dependencies": {
-    "@react-native/new-app-screen": "0.88.1",
+    "@react-native/new-app-screen": "0.89.0",
     "react": "19.3.1",
-    "react-native": "0.88.1",
+    "react-native": "0.89.0",
     "react-native-safe-area-context": "^5.11.1"
   },
   "devDependencies": {
@@ -37,11 +37,11 @@
     "@react-native-community/cli": "^21.0.0",
     "@react-native-community/cli-platform-android": "^21.1.1",
     "@react-native-community/cli-platform-ios": "^21.0.0",
-    "@react-native/babel-preset": "0.88.1",
-    "@react-native/eslint-config": "0.88.1",
-    "@react-native/jest-preset": "0.88.1",
-    "@react-native/metro-config": "0.88.1",
-    "@react-native/typescript-config": "0.88.1",
+    "@react-native/babel-preset": "0.89.0",
+    "@react-native/eslint-config": "0.89.0",
+    "@react-native/jest-preset": "0.89.0",
+    "@react-native/metro-config": "0.89.0",
+    "@react-native/typescript-config": "0.89.0",
     "@types/jest": "^30.0.0",
     "@types/react": "^19.3.3",
     "@types/react-test-renderer": "^19.3.1",
